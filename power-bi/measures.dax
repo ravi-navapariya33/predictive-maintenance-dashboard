@@ -1,0 +1,11 @@
+Total Readings = COUNTROWS(condition_metrics)
+
+Critical Readings = CALCULATE([Total Readings], condition_metrics[risk_status] = "Critical") + 0
+
+Watch Readings = CALCULATE([Total Readings], condition_metrics[risk_status] = "Watch") + 0
+
+Critical Rate = DIVIDE([Critical Readings], [Total Readings], 0)
+
+Average Temperature = AVERAGE(condition_metrics[temperature_c])
+
+Average Vibration = AVERAGE(condition_metrics[vibration_mm_s])
