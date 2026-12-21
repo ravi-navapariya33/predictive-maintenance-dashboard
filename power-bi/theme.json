@@ -1,0 +1,12 @@
+{
+  "name": "Industrial Maintenance",
+  "dataColors": [
+    "#12356B",
+    "#C75208",
+    "#25877B",
+    "#A32A12"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#17324E",
+  "tableAccent": "#12356B"
+}
